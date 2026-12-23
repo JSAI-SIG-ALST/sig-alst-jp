@@ -2,7 +2,7 @@
 slug: alst109cfp
 title: 人工知能学会 第109回 先進的学習科学と工学研究会(SIG-ALST) 発表募集
 date: 2026-12-23
-draft: true
+draft: false
 categories:
   - cfp
 theme: 一般
