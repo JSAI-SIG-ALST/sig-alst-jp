@@ -17,8 +17,10 @@ content:
     format: yaml-frontmatter
     view:
       primary: title
-      sort: date
-      order: desc
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
       fields: [title, date, draft]
     fields:
       - { name: slug,  label: スラッグ（URL・半角英数とハイフン）, type: string, required: true }
@@ -69,8 +71,10 @@ content:
     format: yaml-frontmatter
     view:
       primary: title
-      sort: date
-      order: desc
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
       fields: [title, date, draft]
     fields:
       - { name: slug,  label: スラッグ（URL・半角英数とハイフン）, type: string, required: true }
@@ -142,8 +146,10 @@ content:
     format: yaml-frontmatter
     view:
       primary: title
-      sort: date
-      order: desc
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
       fields: [title, date, draft]
     fields:
       - { name: slug,  label: スラッグ（URL・半角英数とハイフン）, type: string, required: true }
